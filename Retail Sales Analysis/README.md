@@ -128,9 +128,9 @@ I document my project development and learning journey on my YouTube channel.
 
 | Part | Topic | Video |
 |---|---|---|
-| Part 1 | SQL Project Development | [Watch Video](PASTE_PART_1_LINK) |
-| Part 2 | SQL Analysis | [Watch Video](PASTE_PART_2_LINK) |
-| Part 3 | Power BI Dashboard | [Watch Video](PASTE_PART_3_LINK) |
+| Part 1 | SQL Project Development | [Watch Video](https://youtu.be/wwodatrha44?si=I1DpmQNlXH4PRSWi) |
+| Part 2 | SQL Analysis | [Watch Video](https://youtu.be/n4i7KC7g1qA?si=zyzrL8nRDUg3NUEF) |
+| Part 3 | Power BI Dashboard | [Watch Video](https://youtu.be/Tck9bqf7phc?si=WZSHUGKWAgj4lOoq) |
 
 📺 **YouTube Channel:** [Data to Intelligence](https://www.youtube.com/@DataToIntelligenceAI)
 
