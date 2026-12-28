@@ -10,7 +10,7 @@ Each project is an opportunity to practice writing queries, explore datasets, an
 
 ### Project 1: Retail Sales Analysis
 - **Level:** Beginner
-- **Status:** 🔴 Not Started
+- **Status:** 🟢 Completed
 
 **About the project:**
 Explore retail sales data to understand sales performance, products, revenue and customer purchasing patterns using basic SQL queries.
@@ -29,7 +29,7 @@ Explore retail sales data to understand sales performance, products, revenue and
 - Monthly sales trends
 - Average order value
 
-**YouTube:** [Watch Project Video](https://youtu.be/AbCd1234567)
+**YouTube:** [Watch Project Video](https://youtube.com/playlist?list=PLZSxuRw8yuJA&si=49UW0m0qZVIJYMWC)
 
 ---
 
@@ -139,7 +139,7 @@ Analyze inventory and supply chain data to understand stock availability, produc
 
 | Project | Level | Status |
 |---|---|---|
-| Retail Sales Analysis | Beginner | 🔴 Not Started |
+| Retail Sales Analysis | Beginner | 🟢 Completed |
 | HR & Employee Analysis | Beginner – Intermediate | 🔴 Not Started |
 | Olist E-commerce Analysis | Intermediate | 🔴 Not Started |
 | Customer Retention & Churn | Intermediate – Advanced | 🔴 Not Started |
