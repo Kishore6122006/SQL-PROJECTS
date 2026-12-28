@@ -8,7 +8,7 @@ Each project is an opportunity to practice writing queries, explore datasets, an
 
 ## Projects
 
-### Project 1: Retail Sales Analysis
+### Project 1: [Retail Sales Analysis](./Retail%20Sales%20Analysis/README.md)
 - **Level:** Beginner
 - **Status:** 🟢 Completed
 
@@ -29,7 +29,7 @@ Explore retail sales data to understand sales performance, products, revenue and
 - Monthly sales trends
 - Average order value
 
-**YouTube:** [Watch Project Video](https://youtube.com/playlist?list=PLZSxuRw8yuJA&si=49UW0m0qZVIJYMWC)
+**YouTube:** [Watch Project Playlist](https://youtube.com/playlist?list=PLZSxuRw8yuJA&si=49UW0m0qZVIJYMWC)
 
 ---
 
@@ -145,6 +145,7 @@ Analyze inventory and supply chain data to understand stock availability, produc
 | Customer Retention & Churn | Intermediate – Advanced | 🔴 Not Started |
 | Supply Chain & Inventory | Advanced | 🔴 Not Started |
 
+📺 *YouTube Channel:* [Data to Intelligence](https://www.youtube.com/@DataToIntelligenceAI)
 ---
 
 I'm learning by doing, and I'll update this repository as I complete each project and discover new things along the way.
