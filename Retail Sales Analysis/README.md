@@ -105,7 +105,7 @@ After completing the SQL analysis, I use Power BI to create an interactive dashb
 
 <!-- Upload your dashboard screenshot into a dashboard folder and update this path if needed. -->
 
-![Retail Sales Power BI Dashboard](dashboard/Retail_sales_dashboard.png)
+![Retail Sales Power BI Dashboard](dashboard/Retail_sales_dashboard.jpg)
 
 ## 📁 Project Resources
 
